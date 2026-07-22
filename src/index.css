@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Long+Cang&family=Mountains+of+Christmas:wght@400;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --cream: #FCF8F0;
+  --blush: #F5E6E3;
+  --blush-deep: #E2C2BD;
+  --sage: #E2ECE6;
+  --sage-deep: #BFCFC5;
+  --maroon: #631B26;
+  --maroon-deep: #430E16;
+  --gold: #C8A261;
+  --gold-light: #F3E5AB;
+  --ink: #2B1D20;
+  --muted: #7A696C;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --dusty-rose: #9F4A56; 
+}
+
+@theme {
+  --font-sans: "Noto Sans SC", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Long Cang", cursive;
+  --font-script: "Long Cang", cursive;
+  --font-rococo: "Mountains of Christmas", serif;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.75;
+  overflow-x: hidden;
+  position: relative;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--blush-deep);
+  border-radius: 5px;
+  border: 2px solid var(--cream);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--maroon);
+}

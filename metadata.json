@@ -1,0 +1,6 @@
+{
+  "name": "Gefei Zhang Portfolio",
+  "description": "张格菲的个人摄影与设计作品集，包含洛可可古典艺术风格与现代视听传播叙事探索。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
